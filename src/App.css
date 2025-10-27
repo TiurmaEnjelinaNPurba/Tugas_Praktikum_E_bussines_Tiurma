@@ -1,0 +1,87 @@
+body {
+  background-color: #f9fafb;
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center; /* ini bikin konten di tengah horizontal */
+  align-items: center; /* ini bikin konten di tengah vertical */
+  min-height: 100vh; /* supaya tetap di tengah walau layar besar */
+}
+
+.container {
+  max-width: 700px;
+  width: 100%;
+  text-align: center;
+}
+
+h1 {
+  color: #1f2937;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+.user-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 20px 30px;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.user-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+}
+
+.user-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #111827;
+  margin-right: 15px; /* kasih jarak antara nama dan umur */
+}
+
+.user-age {
+  font-size: 1rem;
+  color: #4b5563;
+}
+
+/* ============================= */
+/* TAMPILAN UNTUK COUNT BUTTON   */
+/* ============================= */
+.count-container {
+  margin-top: 30px;
+  text-align: center;
+}
+
+.count-text {
+  font-size: 1.2rem;
+  color: #1f2937;
+  margin-bottom: 10px;
+}
+
+.count-value {
+  color: #2563eb;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+
+.count-button {
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.count-button:hover {
+  background-color: #1e40af;
+  transform: translateY(-2px);
+}
