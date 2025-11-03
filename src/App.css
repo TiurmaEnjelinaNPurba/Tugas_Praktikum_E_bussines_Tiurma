@@ -1,38 +1,67 @@
-.App {
+/* Styling umum halaman */
+body {
+  background-color: #fff8ec; /* warna krem lembut */
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Judul utama */
+h1 {
+  color: #d35400; /* oranye hangat */
+  margin-bottom: 5px;
+}
+
+/* Subjudul */
+h3 {
+  color: #5d4037;
+  font-weight: 600;
+  margin-top: 0;
+}
+
+/* Paragraf deskripsi */
+p {
+  color: #6d4c41;
+}
+
+/* Tabel daftar pelanggan */
+table {
+  border-collapse: collapse;
+  width: 80%;
+  margin: 20px auto;
+  background-color: #fffdf7;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+/* Header tabel */
+thead {
+  background-color: #ffcc80;
+  color: #3e2723;
+}
+
+/* Sel tabel */
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+/* Warna bergantian untuk baris tabel */
+tbody tr:nth-child(even) {
+  background-color: #fff3e0;
+}
+
+/* Hover effect biar interaktif */
+tbody tr:hover {
+  background-color: #ffe0b2;
+  transition: 0.2s;
+}
+
+/* Catatan bawah */
+footer {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  color: #8d6e63;
+  margin-top: 20px;
+  font-style: italic;
 }
